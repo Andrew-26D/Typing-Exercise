@@ -136,7 +136,6 @@ reset.addEventListener("click", function () {
 
   testArea.placeholder = "متن را اینجا تایپ کنید";
 
-  // First fade out smoothly
   text2.style.transition = "opacity 300ms ease, transform 300ms ease";
 
   text2.style.opacity = "0";
@@ -211,14 +210,23 @@ back.addEventListener("click", function () {
   // Wait for fade-out, then change text and fade in
   setTimeout(() => {
     if (currentIndex < textList.length - 1) {
-      currentIndex++;
-    } else {
+      textNumber.innerText = "Text Number " + (currentIndex - 1);
+      currentIndex--;
+
+
+    }else if( currentIndex > textList.length - 1 ){
+
+      textNumber.innerText = "Text Number " +"1";
+
+      currentIndex = 1;
+
+    }else {
       currentIndex = 0;
     }
 
     text2.innerText = textList[currentIndex];
     mainText = textList[currentIndex];
-    textNumber.innerText = "Text Number " + (currentIndex + 1);
+    
 
     // Fade-in
     text2.style.opacity = "1";
