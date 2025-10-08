@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <link rel="stylesheet" href="style-typeTest.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="header"><h1>تست سنجش سرعت تایپ</h1></section>
+
+
+    <section class="transcription">
+        <p>تست سنجش سرعت تایپ یک ابزار آنلاین است که به کاربران کمک میکند
+         تا مهارت تایپ خود را ارزیابی و بهبود بخشند. این تست معمولاً شامل
+          یک متن نمونه است که کاربر باید آن را در مدت زمان مشخصی تایپ کند.
+           در پایان تست، سرعت تایپ (معمولاً بر حسب کلمات در دقیقه) و دقت
+            (نسبت اشتباهات به کل کلمات تایپ شده) محاسبه میشود.</p>
+     <p>فرایند سنجش سرعت تایپ به این صورت است که
+         با شروع تایپ کاربر، تایمر شروع به
+           کار میکند. تایپ هر حرف توسط کاربر با متن اصلی چک میشود
+          و رنگ کادر نشانگر درستی فرایند میباشد.</p>
+    </section>
+
+
+
+
+<div class="text-to-type">
+        <h3>متن برای تایپ کردن:</h3>
+        
+        <article class="text2">
+            <p style=" user-select: none;"></p>
+        </article>
+    </div>
+
+
+
+
+    <section class="test-area">
+      
+        <textarea id="test-area" placeholder="متن را اینجا تایپ کنید" autofocus></textarea>
+    </section>
+
+    <section class="timer1">
+     
+        <button class="Btn-Container" class="btn-next">
+  <span class="text">بعدی</span>
+  <span class="icon-Container">
+    <img class="next" src="/Icons/noun-arrow-7853688 copy.webp" alt="">
+  </span>
+        </button>
+        <button class="Btn-Container" class="btn-back">
+  <span class="text">قبلی</span>
+  <span class="icon-Container">
+    <img class="back" src="/Icons/noun-arrow-7853688 copy.webp" alt="">
+  </span>
+        </button>
+
+        <button class="Btn-Container" class="btn-reset">
+  <span class="text">شروع مجدد</span>
+  <span class="icon-Container">
+    <img class="reset" src="/Icons/noun-try-again-5630870 copy.webp" alt="">
+  </span>
+        </button>
+      
+        
+      
+        <section id="clock">
+                    <div class="timer">00:00</div>
+                  </section>
+                  
+  <article class="mainNumber">
+    <p class="number">Text Number 1</p>
+  </article>
+
+
+    
+</body>
+<script src="script-typeTest.js"></script>
+</html>

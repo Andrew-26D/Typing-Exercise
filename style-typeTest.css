@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Rubik", sans-serif;
+}
+
+body{
+    background: #151A28;
+}
+.header{
+    height: 150px;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 20px;
+    color: #f0f0f0;
+    background-color:#151A28 ;
+    line-height: 150px;
+    font-family: 'Zain', sans-serif;
+}
+.transcription{
+  
+    background: #ffffff00;
+    padding: 20px;
+    /* box-shadow: 10 10 10px rgba(0,0,0,0.1); */
+    font-size: 20px;
+    color: #ffffff;
+    min-height: 150px;
+    line-height: 3;
+    border-radius: 20px;
+    /* border: 3px solid #333333; */
+    margin: 20px 20px;
+
+    
+}
+
+
+
+
+
+.text2{
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-size: 20px;
+    color:#747a89;
+    min-height: 40px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    direction: ltr;
+    border-radius: 20px;
+    margin-top: 10px;
+    border: 2px solid #333333;
+    transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+    opacity: 1;
+        transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+    opacity: 1;
+
+}
+.text-to-type{
+    padding: 20px;
+    font-size: 20px;
+    color:  #747a89;;
+    min-height: 150px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    border-radius: 5px;
+
+} 
+
+.test-area{
+    height: 160px;
+    margin: 20px 20px;
+    font-size: 20px;
+    border: 2px solid #333333;
+    outline: none;
+    resize: none;
+    border-radius: 25px;
+    border: 0;
+    z-index: 10;
+    background-color: none;
+  
+}  
+
+#test-area{
+    width: 100%;
+    height: 150px;
+     outline: none;
+     padding: 20px;
+     direction: ltr;
+     font-size: 20px;
+     border-radius: 20px;
+     background-color:  #151A28;
+     box-shadow: inset 3px 3px 20px 2px rgba(36, 54, 105, 0.5);
+     color:#747a89;
+     resize: none;
+     z-index: -1;
+     border: 2px solid #333333;
+     transition: all 300ms ease-in-out;
+} 
+.test-area:hover{
+transition: all 300ms ease-in-out;
+
+}
+.timer{
+    font-size: 30px;
+    color: #ffffff;
+    margin: 20px;
+}
+.timer1{
+    font-size: 30px;
+    color: #333333;
+    margin: 20px;
+}
+/* From Uiverse.io by vinodjangid07 */ 
+.Btn-Container {
+  display: flex;
+  width: 170px;
+  height: fit-content;
+  background-color: #151A28;
+  border-radius: 40px;
+  border: 2px solid #333333;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 300ms ease-in-out;
+  margin-top: 20px;
+}
+
+.Btn-Container:hover{
+  box-shadow: 0px 5px 10px #bebebe;
+
+}
+
+
+.icon-Container {
+  width: 45px;
+  height: 45px;
+  background-color:  #B0BEC5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 3px solid #1d2129;
+  
+}
+.text {
+  width: calc(170px - 45px);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.1em;
+  letter-spacing: 1.2px;
+}
+
+
+
+
+
+.next {
+  transition-duration: 1.5s;
+  width: 30px;
+  height: 20px;
+  rotate: 180deg;
+  
+
+}
+.next:hover{
+  transition-duration: 1.5s;
+  animation: arrow 1s linear infinite;
+}
+@keyframes arrow {
+  0% {
+    opacity: 0;
+    margin-left: 0px;
+  }
+  100% {
+    opacity: 1;
+    margin-left: 8px;
+  }
+}
+
+
+
+.reset{
+  transition-duration: 1.5s;
+  width: 28px;
+  height: 28px;
+}
+
+.reset:hover{
+  transition-duration: 1.5s;
+  animation: arrow1 1s linear infinite;
+}
+@keyframes arrow1 {
+  0% {
+    opacity: 0;
+    rotate: 0deg;
+  }
+  100% {
+    opacity: 1;
+    rotate: -180deg;
+  }
+}
+
+
+
+
+
+.back{
+  transition-duration: 1.5s;
+  width: 30px;
+  height: 20px;
+}
+.back:hover {
+  transition-duration: 1.5s;
+  animation: arrow2 1s linear infinite;
+}
+@keyframes arrow2 {
+  0% {
+    opacity: 0;
+    margin-left: 0px;
+  }
+  100% {
+    opacity: 1;
+    margin-right: 8px;
+  }
+
+
+
+
+
+
+
+
+
+}
+.mainNumber{
+width: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.number{
+  background-color: #b0bec500;
+  color: #747a89;;
+  padding-inline: 10px ;
+  padding-block: 5px ;
+  border-radius: 5px;
+}
